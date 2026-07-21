@@ -1,18 +1,33 @@
-## Getting Started
+# Calculadora Java
+Realiza simples calculos matematicos.
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Sobre
+Projeto feito para treinar lógica de programação e tratamento de exceções em Java
 
-## Folder Structure
+## 🚀 Funcionalidades
 
-The workspace contains two folders by default, where:
+- Soma, subtração, multiplicação e divisão
+- Tratamento de erro para entradas inválidas
+- Loop para múltiplas operações sem reiniciar o programa
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+- ## 🛠️ Tecnologias
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- Java 17
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## ▶️ Como rodar
 
-## Dependency Management
+\`\`\`bash
+javac App.java Calculadora.java
+java App
+\`\`\`
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## 📚 O que aprendi
+
+- Diferença entre uso correto e incorreto do método toString()
+- Tratamento de exceções com try/catch
+- Encapsulamento e getters
+
+## 🔧 Possíveis melhorias futuras
+
+- Usar enum em vez de números para as operações
+- Separar leitura de entrada da lógica de cálculo
